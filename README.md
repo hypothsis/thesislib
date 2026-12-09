@@ -11,6 +11,7 @@ Definitions that Thesis's statements need and that Mathlib does not have yet, ma
 | --- | --- | --- |
 | `ThesisLib.Graph.Connectivity` | `ThesisLib.IsKConnected`, vertex connectivity | Thomassen's chord and line-graph conjectures, Fleischner, Lovász path removal |
 | `ThesisLib.Graph.Minor` | `ThesisLib.HasCliqueMinor` | Hadwiger's conjecture |
+| `ThesisLib.Graph.Planar` | `ThesisLib.IsPlanar` (a drawing in the plane) | Erdős problems 1018 and 1019 |
 | `ThesisLib.Digraph.Cycle` | `ThesisLib.IsDirectedCycle` | Caccetta–Häggkvist, Bermond–Thomassen, Hoàng–Reed, Chudnovsky–Seymour–Sullivan |
 | `ThesisLib.Multigraph.Flow` | `cut`, `Bridgeless`, `EdgeConnected`, `HasNowhereZeroFlow` in `ThesisLib.Multigraph` | Tutte's 3-flow and 5-flow conjectures, Jain's unit vector flow conjecture |
 

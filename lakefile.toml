@@ -1,5 +1,5 @@
 name = "thesislib"
-version = "1.0.0"
+version = "1.1.0"
 defaultTargets = ["ThesisLib"]
 
 # Mathlib at the commit the board pins; a project that requires ThesisLib must pin the same Mathlib.
